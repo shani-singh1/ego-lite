@@ -22,7 +22,7 @@
       },
       "returns": {
         "type": "array",
-        "description": "Array of {name, owner, stars, description} objects."
+        "description": "Array of {name, owner, stars, link, description} objects."
       }
     },
     "get_open_issues": {
